@@ -13,7 +13,22 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <svg class="svg-filters" aria-hidden="true">
+    <defs>
+      <filter id="sharpenFilter" color-interpolation-filters="sRGB">
+        <feConvolveMatrix
+          order="3"
+          kernelMatrix="0 -0.18 0 -0.18 1.72 -0.18 0 -0.18 0"
+          divisor="1"
+          edgeMode="duplicate"
+          preserveAlpha="true"
+        />
+      </filter>
+    </defs>
+  </svg>
   <canvas id="sequence" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="scroll-beam" id="scrollBeam" aria-hidden="true"></div>
 
   <header class="site-header" id="top">
     <a href="#hero" class="brand" aria-label="Thea Panha Home">
