@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thea Panha — Full-Stack Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="sequence" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <a href="#hero" class="brand" aria-label="Thea Panha Home">
+      <svg class="brand-mark" viewBox="0 0 36 28" fill="none" aria-hidden="true">
+        <path
+          d="M27.5 4.2C23.8 4.2 20.6 7.4 17.6 12.6C14.7 17.6 11.7 21.5 7.8 21.5C4.8 21.5 2.8 19.3 2.8 16.4C2.8 13.4 5.1 11.2 8.1 11.2C11.9 11.2 15.1 14.5 18.2 19.3C20.3 22.6 22.9 24.4 26.2 24.4"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+        />
+        <path
+          d="M29.4 6.1C27.2 8.9 25.1 12.4 23.1 15.8"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+        />
+      </svg>
+      <span class="brand-name">Thea Panha</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">WORK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#education">EDUCATION</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="mobileDrawer"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#education">EDUCATION</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+
+  <main class="page-content">
+    <!-- Hero Section -->
+    <section class="section hero" id="hero">
+      <div class="hero-left">
+        <div class="hero-main">
+          <span class="eyebrow hero-eyebrow">THEA PANHA &middot; FULL-STACK DEVELOPER</span>
+          <h1 class="hero-title">CREATE</h1>
+          <p class="hero-subtitle">
+            Junior Web Developer &amp; Full-Stack Builder.<br />
+            Based in Phnom Penh, Cambodia.
+          </p>
+          <a href="#work" class="cta-pill">
+            <span>VIEW WORK</span>
+            <span class="cta-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+
+        <div class="social-proof">
+          <div class="avatar-stack" aria-hidden="true">
+            <span class="avatar avatar-badge">PHP</span>
+            <span class="avatar avatar-badge">JS</span>
+            <span class="avatar avatar-badge">API</span>
+            <span class="avatar avatar-badge">DB</span>
+            <span class="avatar-count">4+</span>
+          </div>
+          <p class="social-caption">
+            Live university, association &amp;<br />
+            full-stack web applications shipped.
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="availability-block">
+          <span class="availability-label">
+            AVAILABLE FOR <span class="status-dot" aria-hidden="true"></span>
+          </span>
+          <p class="availability-title">
+            Web Developer<br />
+            Opportunities
+          </p>
+        </div>
+
+        <blockquote class="testimonial-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="quote-text">
+            Building responsive websites and full-stack web apps with React.js, PHP/Laravel, Node.js, MySQL, and MongoDB.
+          </p>
+          <footer class="quote-author">
+            <div>
+              <cite class="author-name">THEA PANHA</cite>
+              <span class="author-role">PHNOM PENH, CAMBODIA</span>
+            </div>
+            <span class="author-avatar" aria-hidden="true">TP</span>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="section band" id="work">
+      <div class="rail rail-left reveal">
+        <span class="eyebrow">PROJECT EXPERIENCE</span>
+        <h2 class="section-heading">SHIPPED<br />PROJECTS</h2>
+        <p class="section-copy">
+          Hands-on full-stack experience across educational institutions, digital libraries, administrative dashboards, and self-discovery platforms.
+        </p>
+      </div>
+
+      <div class="rail rail-right reveal">
+        <article class="glass-card project-card">
+          <div class="card-meta">
+            <span>01 / PHP &middot; MYSQL &middot; DIGITAL LIBRARY</span>
+            <a href="https://lms.psbu.cloud/" target="_blank" rel="noopener noreferrer" class="card-link">LIVE &#8599;</a>
+          </div>
+          <h3>PSBU Digital Library</h3>
+          <p>Database-driven university digital library and educational resource platform built with PHP, MySQL, HTML, CSS, and JavaScript.</p>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="card-meta">
+            <span>02 / PHP &middot; MYSQL &middot; BILINGUAL</span>
+            <a href="https://psbu.edu.kh/" target="_blank" rel="noopener noreferrer" class="card-link">LIVE &#8599;</a>
+          </div>
+          <h3>PSBU Main Page</h3>
+          <p>Database-driven Khmer-first &amp; English university website for programs, departments, scholarships, and student services.</p>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="card-meta">
+            <span>03 / REACT &middot; EXPRESS &middot; MONGODB</span>
+            <a href="https://news-project-dq86.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-link">LIVE &#8599;</a>
+          </div>
+          <h3>PSBU News Admin</h3>
+          <p>Authenticated news administration dashboard featuring RESTful APIs, Khmer/English UI, and full CRUD content management.</p>
+        </article>
+
+        <article class="glass-card project-card">
+          <div class="card-meta">
+            <span>04 / REACT &middot; EXPRESS &middot; MONGODB</span>
+            <a href="https://know-yourself-pi.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-link">LIVE &#8599;</a>
+          </div>
+          <h3>KnowYourself</h3>
+          <p>Responsive self-discovery web application built with React.js, Tailwind CSS, Express REST APIs, MongoDB, and Vercel.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section band" id="about">
+      <div class="rail rail-left reveal">
+        <span class="eyebrow">ABOUT ME</span>
+        <h2 class="section-heading">THEA<br />PANHA</h2>
+        <p class="section-copy">
+          Motivated Junior Web Developer with hands-on experience building responsive websites and web applications using modern frontend and backend technologies. Interested in joining a professional development team to contribute to real-world projects while growing my software engineering skills.
+        </p>
+      </div>
+
+      <div class="rail rail-right reveal">
+        <div class="glass-card stats-grid">
+          <div class="stat-item">
+            <span class="stat-value">4+</span>
+            <span class="stat-label">LIVE WEB PROJECTS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">B.SC</span>
+            <span class="stat-label">COMPUTER SCIENCE</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">KH / EN</span>
+            <span class="stat-label">NATIVE KHMER &middot; INT. ENGLISH &middot; BASIC KOREAN</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">6</span>
+            <span class="stat-label">LEADERSHIP, MARKETING &amp; CRITICAL THINKING</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section band" id="skills">
+      <div class="rail rail-left reveal">
+        <span class="eyebrow">TECHNICAL SKILLS</span>
+        <h2 class="section-heading">FULL-STACK<br />TOOLKIT</h2>
+        <p class="section-copy">
+          Comfortable across frontend interfaces, backend APIs, relational and NoSQL databases, and collaborative Git workflows.
+        </p>
+      </div>
+
+      <div class="rail rail-right reveal">
+        <ul class="glass-card service-list">
+          <li>
+            <span class="service-index">01</span>
+            <div>
+              <h3>Frontend Development</h3>
+              <p>HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Responsive Web Design.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-index">02</span>
+            <div>
+              <h3>Backend &amp; Databases</h3>
+              <p>PHP, Laravel, Node.js, Express.js, REST API, MySQL, MongoDB.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-index">03</span>
+            <div>
+              <h3>Tools &amp; Core Practices</h3>
+              <p>Git, GitHub, VS Code, Postman, JSON, CRUD, Authentication, API Integration, Database Design, Debugging.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-index">04</span>
+            <div>
+              <h3>Soft Skills</h3>
+              <p>Management Skills, Creativity, Digital Marketing, Negotiation, Critical Thinking, Leadership.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section band" id="education">
+      <div class="rail rail-left reveal">
+        <span class="eyebrow">EDUCATION &amp; TRAINING</span>
+        <h2 class="section-heading">ACADEMIC<br />JOURNEY</h2>
+        <p class="section-copy">
+          Computer Science foundation paired with intensive full-stack bootcamps and ongoing cybersecurity training.
+        </p>
+      </div>
+
+      <div class="rail rail-right reveal">
+        <ul class="glass-card service-list">
+          <li>
+            <span class="service-index">2021&ndash;25</span>
+            <div>
+              <h3>Preah Sihamoniraja Buddhist University</h3>
+              <p>Bachelor of Computer Science.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-index">2025</span>
+            <div>
+              <h3>Sala-IT &mdash; Flutter + Laravel 25</h3>
+              <p>6-month intensive cross-platform &amp; Laravel course.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-index">2024</span>
+            <div>
+              <h3>Sala-IT &mdash; Full Stack Web Development (25)</h3>
+              <p>6-month full-stack web engineering program.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-index">NOW</span>
+            <div>
+              <h3>salacyber &mdash; Cybersecurity Fundamentals</h3>
+              <p>Currently studying Networking Fundamentals, Linux / Kali Linux, Nmap, Web Application Security, OWASP Top 10 &amp; Basic Security Testing.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section band band-contact" id="contact">
+      <div class="rail rail-left reveal">
+        <span class="eyebrow">
+          AVAILABLE FOR <span class="status-dot" aria-hidden="true"></span>
+        </span>
+        <h2 class="section-heading">LET&rsquo;S<br />CONNECT</h2>
+        <p class="section-copy">
+          Looking to join a professional development team or collaborate on web applications. Reach out directly by email or phone.
+        </p>
+        <a href="mailto:panhavit146@gmail.com" class="cta-pill">
+          <span>EMAIL ME</span>
+          <span class="cta-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+      <div class="rail rail-right reveal">
+        <div class="glass-card contact-card">
+          <div class="contact-row">
+            <span class="contact-label">EMAIL</span>
+            <a href="mailto:panhavit146@gmail.com">panhavit146@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">PHONE</span>
+            <a href="tel:0965029046">096 502 9046</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">ADDRESS</span>
+            <span>Tonle Bassac Commune, Chamkarmon District, Phnom Penh</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
